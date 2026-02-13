@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mashup Generator</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            padding: 30px;
+            border-radius: 15px;
+            width: 400px;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎵 Mashup Generator</h1>
+
+<div class="card">
+<form method="POST">
+    <input type="text" name="singer" placeholder="Singer Name" required>
+    <input type="number" name="videos" placeholder="Number of Videos (>10)" required>
+    <input type="number" name="duration" placeholder="Duration in seconds (>20)" required>
+    <input type="email" name="email" placeholder="Your Email Address" required>
+    <button type="submit">Generate Mashup</button>
+</form>
+
+</div>
+
+<footer>
+    Made by Sarang Priani | Roll No: 102353017
+</footer>
+
+</body>
+</html>
+
